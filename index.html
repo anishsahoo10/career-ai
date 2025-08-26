@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Career Advisor - Your AI Career Guide</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=SF+Pro+Display:wght@300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/TextPlugin.min.js"></script>
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="logo">
+          <img class="logo-icon" src="https://cdn-icons-png.flaticon.com/512/2103/2103633.png" alt="CareerAI">
+          <span class="logo-text">CareerAI</span>
+        </div>
+        <ul class="nav-menu">
+          <li><a href="#features">Features</a></li>
+          <li><a href="#how-it-works">How It Works</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li class="cta-nav">
+            <a href="#" class="btn-primary">Get Started</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-content">
+        <div class="hero-text">
+          <h1 class="hero-title">
+            <span class="title-main">AI Career Guide</span>
+            <span class="title-sub"
+              >Personalized. Voice-Enabled. Intelligent.</span
+            >
+          </h1>
+          <p class="hero-subtitle">
+            Experience the future of career guidance with advanced AI that
+            understands your voice, analyzes your potential, and creates
+            personalized pathways to success.
+          </p>
+          <div class="hero-cta">
+            <button class="btn-primary">Get Started</button>
+            <span class="price-note">Free to start</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="device-mockup">
+          <div class="screen">
+            <div class="ai-interface">
+              <div class="voice-wave"></div>
+              <div class="chat-bubble">
+                "Help me transition to data science"
+              </div>
+              <div class="ai-response">Analyzing your profile...</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Immersive Feature Showcase -->
+    <section class="feature-showcase">
+      <div class="showcase-item" data-feature="voice">
+        <div class="showcase-content">
+          <h2>Voice-First Experience</h2>
+          <p>
+            Natural conversations with advanced AI. Just speak your career goals
+            and get instant, personalized guidance.
+          </p>
+          <div class="feature-highlights">
+            <div class="highlight-item">
+              <span class="highlight-icon">🎤</span>
+              <span>Natural Speech Recognition</span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-icon">🧠</span>
+              <span>Context-Aware Responses</span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-icon">⚡</span>
+              <span>Real-time Processing</span>
+            </div>
+          </div>
+        </div>
+        <div class="showcase-visual">
+          <div class="voice-visualization">
+            <div class="sound-wave"></div>
+            <div class="sound-wave"></div>
+            <div class="sound-wave"></div>
+            <div class="sound-wave"></div>
+            <div class="sound-wave"></div>
+            <div class="sound-wave"></div>
+            <div class="sound-wave"></div>
+            <div class="sound-wave"></div>
+            <div class="sound-wave"></div>
+          </div>
+          <div class="voice-status">Listening...</div>
+          <div class="voice-examples">
+            <div class="example-bubble">
+              "Help me transition to data science"
+            </div>
+            <div class="example-bubble">
+              "What skills do I need for product management?"
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="showcase-item" data-feature="analysis">
+        <div class="showcase-content">
+          <h2>Intelligent Analysis</h2>
+          <p>
+            AI-powered skill gap analysis and career matching with 98% accuracy.
+          </p>
+        </div>
+        <div class="showcase-visual">
+          <div class="analysis-chart">
+            <div
+              class="skill-bar"
+              data-skill="JavaScript"
+              data-level="90"
+            ></div>
+            <div class="skill-bar" data-skill="Python" data-level="75"></div>
+            <div
+              class="skill-bar"
+              data-skill="Machine Learning"
+              data-level="45"
+            ></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="showcase-item" data-feature="roadmap">
+        <div class="showcase-content">
+          <h2>Personalized Roadmap</h2>
+          <p>Step-by-step learning paths tailored to your career goals.</p>
+        </div>
+        <div class="showcase-visual">
+          <div class="skills-grid">
+            <div class="skill-card" data-skill="python">
+              <div class="skill-header">
+                <img
+                  class="skill-logo"
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"
+                  alt="Python"
+                />
+                <div class="skill-info">
+                  <h3>Python</h3>
+                  <p>Advanced Programming</p>
+                </div>
+              </div>
+              <div class="skill-progress">
+                <div class="progress-circle" data-progress="95">
+                  <span class="progress-value">95%</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="skill-card" data-skill="ml">
+              <div class="skill-header">
+                <img
+                  class="skill-logo"
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg"
+                  alt="ML"
+                />
+                <div class="skill-info">
+                  <h3>Machine Learning</h3>
+                  <p>AI & Data Science</p>
+                </div>
+              </div>
+              <div class="skill-progress">
+                <div class="progress-circle" data-progress="78">
+                  <span class="progress-value">78%</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="skill-card" data-skill="sql">
+              <div class="skill-header">
+                <img
+                  class="skill-logo"
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg"
+                  alt="SQL"
+                />
+                <div class="skill-info">
+                  <h3>SQL Database</h3>
+                  <p>Data Management</p>
+                </div>
+              </div>
+              <div class="skill-progress">
+                <div class="progress-circle" data-progress="60">
+                  <span class="progress-value">60%</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="learning-path">
+            <div class="path-step completed" data-step="1">
+              <div class="step-number">1</div>
+              <div class="step-content">
+                <h4>Resume Analysis</h4>
+                <p>Profile evaluation complete</p>
+              </div>
+            </div>
+            <div class="path-step active" data-step="2">
+              <div class="step-number">2</div>
+              <div class="step-content">
+                <h4>Skill Assessment</h4>
+                <p>Currently in progress</p>
+              </div>
+            </div>
+            <div class="path-step" data-step="3">
+              <div class="step-number">3</div>
+              <div class="step-content">
+                <h4>Learning Path</h4>
+                <p>Personalized curriculum</p>
+              </div>
+            </div>
+            <div class="path-step" data-step="4">
+              <div class="step-number">4</div>
+              <div class="step-content">
+                <h4>Interview Prep</h4>
+                <p>Practice & feedback</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technology Section -->
+    <section class="technology">
+      <div class="video-section">
+        <video autoplay muted loop playsinline>
+          <source
+            src="https://videos.pexels.com/video-files/3571264/3571264-uhd_2560_1440_30fps.mp4"
+            type="video/mp4"
+          />
+        </video>
+        <div class="video-overlay"></div>
+        <div class="video-content">
+          <h2 class="tech-title">Powered by Advanced AI</h2>
+          <p class="tech-subtitle">
+            Experience the future of intelligent career guidance
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="final-cta">
+      <div class="container">
+        <h2>Ready to transform your career?</h2>
+        <p>Join thousands of professionals already using AI guidance</p>
+        <button class="btn-primary btn-large">Get Started Today</button>
+      </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Choose Your Plan</h2>
+          <p class="section-subtitle">Start free, upgrade when you're ready</p>
+        </div>
+        <div class="pricing-cards">
+          <div class="pricing-card">
+            <div class="plan-header">
+              <h3>Free</h3>
+              <div class="price">$0<span>/month</span></div>
+            </div>
+            <ul class="features-list">
+              <li>✓ Basic career matching</li>
+              <li>✓ 3 skill assessments</li>
+              <li>✓ Resume upload</li>
+              <li>✓ Community support</li>
+            </ul>
+            <button class="btn-outline">Get Started</button>
+          </div>
+          <div class="pricing-card featured">
+            <div class="popular-badge">Most Popular</div>
+            <div class="plan-header">
+              <h3>Pro</h3>
+              <div class="price">$29<span>/month</span></div>
+            </div>
+            <ul class="features-list">
+              <li>✓ Unlimited assessments</li>
+              <li>✓ Voice interactions</li>
+              <li>✓ Interview practice</li>
+              <li>✓ Personalized roadmaps</li>
+              <li>✓ Priority support</li>
+            </ul>
+            <button class="btn-primary">Start Pro Trial</button>
+          </div>
+          <div class="pricing-card">
+            <div class="plan-header">
+              <h3>Enterprise</h3>
+              <div class="price">Custom</div>
+            </div>
+            <ul class="features-list">
+              <li>✓ Team management</li>
+              <li>✓ Custom integrations</li>
+              <li>✓ Advanced analytics</li>
+              <li>✓ Dedicated support</li>
+            </ul>
+            <button class="btn-outline">Contact Sales</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+      <div class="cta-bg">
+        <img
+          src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80"
+          alt="Professional success"
+        />
+        <div class="cta-overlay"></div>
+      </div>
+      <div class="container">
+        <div class="cta-content">
+          <h2>Start Your Career Journey</h2>
+          <p>
+            Join thousands of professionals transforming their careers with
+            AI-powered guidance
+          </p>
+          <button class="btn-primary btn-large">
+            Start Your Career Journey
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-brand">
+            <div class="logo">
+              <img class="logo-icon" src="https://cdn-icons-png.flaticon.com/512/2103/2103633.png" alt="CareerAI">
+              <span class="logo-text">CareerAI</span>
+            </div>
+            <p>
+              Empowering careers with AI-driven insights and personalized
+              guidance.
+            </p>
+          </div>
+          <div class="footer-links">
+            <div class="link-group">
+              <h4>Product</h4>
+              <a href="#">Features</a>
+              <a href="#">Pricing</a>
+              <a href="#">API</a>
+            </div>
+            <div class="link-group">
+              <h4>Company</h4>
+              <a href="#">About</a>
+              <a href="#">Careers</a>
+              <a href="#">Contact</a>
+            </div>
+            <div class="link-group">
+              <h4>Support</h4>
+              <a href="#">Help Center</a>
+              <a href="#">Privacy</a>
+              <a href="#">Terms</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 CareerAI. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="scroll-animation.js"></script>
+  </body>
+</html>
